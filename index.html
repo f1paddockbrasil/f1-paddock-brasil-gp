@@ -56,12 +56,17 @@ h2{font-size:25px;margin:0;letter-spacing:-.4px}.sub{color:var(--muted);font-siz
 .btn{display:inline-block;background:var(--red);padding:10px 15px;border-radius:7px;font-weight:800;font-size:12px;margin-top:8px}
 .track-map{
   width:100%;
-  max-width:620px;
-  margin:0 auto 24px;
-  padding:12px;
-  background:#101319;
-  border:1px solid #2a303a;
-  border-radius:12px;
+  max-width:100%;
+  overflow:hidden;
+}
+
+.track-map img{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:auto;
+  object-fit:contain;
+  border-radius:8px;
 }
 
 .track-map svg{
